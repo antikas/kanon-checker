@@ -1,0 +1,21 @@
+html {
+  font-size: 112.5%;
+}
+
+body {
+  margin: 0;
+  padding: var(--space-page);
+  background: var(--colour-paper);
+  color: var(--colour-ink);
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+}
+
+h1 {
+  font-size: var(--size-h1);
+  font-weight: 400;
+}
+
+a {
+  color: var(--colour-link);
+}

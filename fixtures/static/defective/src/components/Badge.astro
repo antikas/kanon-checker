@@ -1,0 +1,13 @@
+---
+const { text } = Astro.props;
+---
+<span class="badge">{text}</span>
+
+<style>
+  .badge {
+    color: #c00;
+    font-size: 14px;
+    font-family: "Helvetica Neue", var(--font-body);
+    border-radius: var(--radius-1);
+  }
+</style>

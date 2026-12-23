@@ -1,0 +1,7 @@
+{
+  "static": {
+    "root": ".",
+    "sourceGlobs": ["empty/**/*.astro"],
+    "tokenStylesheets": []
+  }
+}

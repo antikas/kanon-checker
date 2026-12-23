@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crowded icon buttons</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.row {
+  display: flex;
+  gap: 4px;
+}
+
+.icon {
+  box-sizing: border-box;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  background: var(--colour-ink);
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Crowded buttons</h1>
+<p>The two buttons below are small and close together.</p>
+<div class="row"><button class="icon" type="button" aria-label="Previous slide"></button><button class="icon" type="button" aria-label="Next slide"></button></div>
+</main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "static": {
+    "root": ".",
+    "sourceGlobs": ["clean/src/**/*.{astro,tsx,css}", "tokens/*.css"],
+    "tokenStylesheets": []
+  }
+}

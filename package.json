@@ -1,0 +1,22 @@
+{
+  "name": "kanon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Checks source files and rendered pages against configured design tokens and layout rules.",
+  "type": "module",
+  "bin": {
+    "kanon": "src/kanon.js"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node scripts/run-tests.mjs fast",
+    "test:deep": "node scripts/run-tests.mjs deep"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "axe-core": "4.14.1",
+    "playwright": "1.64.1"
+  }
+}

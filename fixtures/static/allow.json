@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "rule": "static.font-family-literal",
+      "file": "defective/src/components/Badge.astro",
+      "line": 10,
+      "reason": "The badge reproduces a partner logotype set in Helvetica Neue, approved in the brand review."
+    }
+  ]
+}

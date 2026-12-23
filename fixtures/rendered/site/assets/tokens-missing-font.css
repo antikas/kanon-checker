@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "Fixture Serif";
+  src: local("Kanon Fixture Absent Face");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  --colour-ink: #1a1a1a;
+  --colour-paper: #fdfcf8;
+  --colour-link: #1546a0;
+  --font-body: "Fixture Serif", serif;
+  --size-body: 1rem;
+  --size-h1: clamp(1.75rem, 1.2rem + 2vw, 2.5rem);
+  --space-page: 1.5rem;
+}

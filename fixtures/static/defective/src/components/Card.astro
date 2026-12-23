@@ -1,0 +1,19 @@
+---
+const { title } = Astro.props;
+const label = "Card #1";
+---
+<article class="card" aria-label={label}>
+  <h2>{title}</h2>
+  <p style="color: var(--colour-ink); margin-block: var(--space-2)">
+    <slot />
+  </p>
+</article>
+
+<style>
+  .card {
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    color: rgb(20, 20, 20);
+    padding: var(--space-3);
+  }
+</style>

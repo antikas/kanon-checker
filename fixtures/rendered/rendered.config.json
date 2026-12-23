@@ -1,0 +1,28 @@
+{
+  "rendered": {
+    "buildDir": "site",
+    "expectedPages": [
+      "arial.html",
+      "best-practice.html",
+      "clean.html",
+      "clipped.html",
+      "console.html",
+      "font-missing.html",
+      "image-alt.html",
+      "long-headline.html",
+      "missing-image.html",
+      "off-token-colour.html",
+      "off-token-size.html",
+      "overflow.html",
+      "scroll-table.html",
+      "small-button.html",
+      "sr-only.html",
+      "target-size.html"
+    ],
+    "widths": [390, 1440],
+    "colorScheme": "light",
+    "tokenStylesheets": ["site/assets/tokens.css"],
+    "targetMin": 44,
+    "headlineMaxLines": 2
+  }
+}

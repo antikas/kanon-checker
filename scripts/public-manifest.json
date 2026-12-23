@@ -1,0 +1,340 @@
+{
+  "files": [
+    {
+      "source": "scripts/public/LICENSE",
+      "destination": "LICENSE"
+    },
+    {
+      "source": "README.md",
+      "destination": "README.md"
+    },
+    {
+      "source": "docs/agent-workflow-guide.md",
+      "destination": "docs/agent-workflow-guide.md"
+    },
+    {
+      "source": "docs/how-kanon-works.md",
+      "destination": "docs/how-kanon-works.md"
+    },
+    {
+      "source": "docs/rules-reference.md",
+      "destination": "docs/rules-reference.md"
+    },
+    {
+      "source": "fixtures/rendered/rendered.config.json",
+      "destination": "fixtures/rendered/rendered.config.json"
+    },
+    {
+      "source": "fixtures/rendered/site/arial.html",
+      "destination": "fixtures/rendered/site/arial.html"
+    },
+    {
+      "source": "fixtures/rendered/site/assets/fonts/LICENSE-fixture-serif.txt",
+      "destination": "fixtures/rendered/site/assets/fonts/LICENSE-fixture-serif.txt"
+    },
+    {
+      "source": "fixtures/rendered/site/assets/fonts/fixture-serif.ttf",
+      "destination": "fixtures/rendered/site/assets/fonts/fixture-serif.ttf"
+    },
+    {
+      "source": "fixtures/rendered/site/assets/mark.svg",
+      "destination": "fixtures/rendered/site/assets/mark.svg"
+    },
+    {
+      "source": "fixtures/rendered/site/assets/site.css",
+      "destination": "fixtures/rendered/site/assets/site.css"
+    },
+    {
+      "source": "fixtures/rendered/site/assets/tokens-missing-font.css",
+      "destination": "fixtures/rendered/site/assets/tokens-missing-font.css"
+    },
+    {
+      "source": "fixtures/rendered/site/assets/tokens.css",
+      "destination": "fixtures/rendered/site/assets/tokens.css"
+    },
+    {
+      "source": "fixtures/rendered/site/best-practice.html",
+      "destination": "fixtures/rendered/site/best-practice.html"
+    },
+    {
+      "source": "fixtures/rendered/site/clean.html",
+      "destination": "fixtures/rendered/site/clean.html"
+    },
+    {
+      "source": "fixtures/rendered/site/clipped.html",
+      "destination": "fixtures/rendered/site/clipped.html"
+    },
+    {
+      "source": "fixtures/rendered/site/console.html",
+      "destination": "fixtures/rendered/site/console.html"
+    },
+    {
+      "source": "fixtures/rendered/site/font-missing.html",
+      "destination": "fixtures/rendered/site/font-missing.html"
+    },
+    {
+      "source": "fixtures/rendered/site/image-alt.html",
+      "destination": "fixtures/rendered/site/image-alt.html"
+    },
+    {
+      "source": "fixtures/rendered/site/long-headline.html",
+      "destination": "fixtures/rendered/site/long-headline.html"
+    },
+    {
+      "source": "fixtures/rendered/site/missing-image.html",
+      "destination": "fixtures/rendered/site/missing-image.html"
+    },
+    {
+      "source": "fixtures/rendered/site/off-token-colour.html",
+      "destination": "fixtures/rendered/site/off-token-colour.html"
+    },
+    {
+      "source": "fixtures/rendered/site/off-token-size.html",
+      "destination": "fixtures/rendered/site/off-token-size.html"
+    },
+    {
+      "source": "fixtures/rendered/site/overflow.html",
+      "destination": "fixtures/rendered/site/overflow.html"
+    },
+    {
+      "source": "fixtures/rendered/site/scroll-table.html",
+      "destination": "fixtures/rendered/site/scroll-table.html"
+    },
+    {
+      "source": "fixtures/rendered/site/small-button.html",
+      "destination": "fixtures/rendered/site/small-button.html"
+    },
+    {
+      "source": "fixtures/rendered/site/sr-only.html",
+      "destination": "fixtures/rendered/site/sr-only.html"
+    },
+    {
+      "source": "fixtures/rendered/site/target-size.html",
+      "destination": "fixtures/rendered/site/target-size.html"
+    },
+    {
+      "source": "fixtures/report/rendered.verdict.json",
+      "destination": "fixtures/report/rendered.verdict.json"
+    },
+    {
+      "source": "fixtures/static/allow.config.json",
+      "destination": "fixtures/static/allow.config.json"
+    },
+    {
+      "source": "fixtures/static/allow.json",
+      "destination": "fixtures/static/allow.json"
+    },
+    {
+      "source": "fixtures/static/clean-unexempt.config.json",
+      "destination": "fixtures/static/clean-unexempt.config.json"
+    },
+    {
+      "source": "fixtures/static/clean.config.json",
+      "destination": "fixtures/static/clean.config.json"
+    },
+    {
+      "source": "fixtures/static/clean/src/components/Hero.astro",
+      "destination": "fixtures/static/clean/src/components/Hero.astro"
+    },
+    {
+      "source": "fixtures/static/clean/src/components/Notice.tsx",
+      "destination": "fixtures/static/clean/src/components/Notice.tsx"
+    },
+    {
+      "source": "fixtures/static/clean/src/styles/site.css",
+      "destination": "fixtures/static/clean/src/styles/site.css"
+    },
+    {
+      "source": "fixtures/static/defective.config.json",
+      "destination": "fixtures/static/defective.config.json"
+    },
+    {
+      "source": "fixtures/static/defective/src/components/Badge.astro",
+      "destination": "fixtures/static/defective/src/components/Badge.astro"
+    },
+    {
+      "source": "fixtures/static/defective/src/components/Card.astro",
+      "destination": "fixtures/static/defective/src/components/Card.astro"
+    },
+    {
+      "source": "fixtures/static/empty.config.json",
+      "destination": "fixtures/static/empty.config.json"
+    },
+    {
+      "source": "fixtures/static/empty/.gitkeep",
+      "destination": "fixtures/static/empty/.gitkeep"
+    },
+    {
+      "source": "fixtures/static/tokens/tokens.css",
+      "destination": "fixtures/static/tokens/tokens.css"
+    },
+    {
+      "source": "package-lock.json",
+      "destination": "package-lock.json"
+    },
+    {
+      "source": "package.json",
+      "destination": "package.json"
+    },
+    {
+      "source": "scripts/export_public.mjs",
+      "destination": "scripts/export_public.mjs"
+    },
+    {
+      "source": "scripts/public-manifest.json",
+      "destination": "scripts/public-manifest.json"
+    },
+    {
+      "source": "scripts/public/LICENSE",
+      "destination": "scripts/public/LICENSE"
+    },
+    {
+      "source": "scripts/run-tests.mjs",
+      "destination": "scripts/run-tests.mjs"
+    },
+    {
+      "source": "src/adapters/accessibility-engine.js",
+      "destination": "src/adapters/accessibility-engine.js"
+    },
+    {
+      "source": "src/adapters/browser-driver.js",
+      "destination": "src/adapters/browser-driver.js"
+    },
+    {
+      "source": "src/adapters/clock.js",
+      "destination": "src/adapters/clock.js"
+    },
+    {
+      "source": "src/adapters/file-reader.js",
+      "destination": "src/adapters/file-reader.js"
+    },
+    {
+      "source": "src/adapters/static-server.js",
+      "destination": "src/adapters/static-server.js"
+    },
+    {
+      "source": "src/cli.js",
+      "destination": "src/cli.js"
+    },
+    {
+      "source": "src/config.js",
+      "destination": "src/config.js"
+    },
+    {
+      "source": "src/exit-codes.js",
+      "destination": "src/exit-codes.js"
+    },
+    {
+      "source": "src/git.js",
+      "destination": "src/git.js"
+    },
+    {
+      "source": "src/glob.js",
+      "destination": "src/glob.js"
+    },
+    {
+      "source": "src/kanon.js",
+      "destination": "src/kanon.js"
+    },
+    {
+      "source": "src/rendered/lane.js",
+      "destination": "src/rendered/lane.js"
+    },
+    {
+      "source": "src/rendered/measure.js",
+      "destination": "src/rendered/measure.js"
+    },
+    {
+      "source": "src/rendered/pages.js",
+      "destination": "src/rendered/pages.js"
+    },
+    {
+      "source": "src/rendered/probes.js",
+      "destination": "src/rendered/probes.js"
+    },
+    {
+      "source": "src/rendered/rules.js",
+      "destination": "src/rendered/rules.js"
+    },
+    {
+      "source": "src/rendered/tokens.js",
+      "destination": "src/rendered/tokens.js"
+    },
+    {
+      "source": "src/report/load.js",
+      "destination": "src/report/load.js"
+    },
+    {
+      "source": "src/report/render.js",
+      "destination": "src/report/render.js"
+    },
+    {
+      "source": "src/static/css.js",
+      "destination": "src/static/css.js"
+    },
+    {
+      "source": "src/static/js.js",
+      "destination": "src/static/js.js"
+    },
+    {
+      "source": "src/static/lane.js",
+      "destination": "src/static/lane.js"
+    },
+    {
+      "source": "src/static/rules.js",
+      "destination": "src/static/rules.js"
+    },
+    {
+      "source": "src/static/scan.js",
+      "destination": "src/static/scan.js"
+    },
+    {
+      "source": "src/static/values.js",
+      "destination": "src/static/values.js"
+    },
+    {
+      "source": "src/verdict.js",
+      "destination": "src/verdict.js"
+    },
+    {
+      "source": "test/deep/rendered-fixtures.test.js",
+      "destination": "test/deep/rendered-fixtures.test.js"
+    },
+    {
+      "source": "test/fast/public-export.test.js",
+      "destination": "test/fast/public-export.test.js"
+    },
+    {
+      "source": "test/fast/rendered-lane.test.js",
+      "destination": "test/fast/rendered-lane.test.js"
+    },
+    {
+      "source": "test/fast/rendered-probes.test.js",
+      "destination": "test/fast/rendered-probes.test.js"
+    },
+    {
+      "source": "test/fast/rendered-rules.test.js",
+      "destination": "test/fast/rendered-rules.test.js"
+    },
+    {
+      "source": "test/fast/report.test.js",
+      "destination": "test/fast/report.test.js"
+    },
+    {
+      "source": "test/fast/skeleton.test.js",
+      "destination": "test/fast/skeleton.test.js"
+    },
+    {
+      "source": "test/fast/static-fixtures.test.js",
+      "destination": "test/fast/static-fixtures.test.js"
+    },
+    {
+      "source": "test/fast/static-rules.test.js",
+      "destination": "test/fast/static-rules.test.js"
+    },
+    {
+      "source": "test/fast/verdict.test.js",
+      "destination": "test/fast/verdict.test.js"
+    }
+  ]
+}

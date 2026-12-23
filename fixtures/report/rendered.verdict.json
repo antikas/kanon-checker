@@ -1,0 +1,402 @@
+{
+  "schema": "kanon.verdict.v1",
+  "run": {
+    "lane": "rendered",
+    "mode": "report",
+    "kanonVersion": "0.0.0",
+    "engines": {
+      "axe-core": "4.14.1",
+      "browser": "chromium 156.0.8078.4",
+      "node": "26.13.1",
+      "playwright": "1.64.1"
+    },
+    "baseCommit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "generatedAt": "2026-01-01T00:00:00.000Z",
+    "counts": {
+      "filesScanned": 0,
+      "pagesVisited": 16,
+      "widths": 2,
+      "pageLoads": 32
+    }
+  },
+  "summary": {
+    "blocking": 31,
+    "warning": 3,
+    "allowed": 0
+  },
+  "findings": [
+    {
+      "ruleId": "font.fallback",
+      "severity": "blocking",
+      "page": "arial.html",
+      "width": 390,
+      "measured": "main > p rendered by Liberation Sans (platform font); family \"Arial\" is not a token web font",
+      "expected": "rendered by the loaded web font of a token family (Fixture Serif)",
+      "fixClass": "font"
+    },
+    {
+      "ruleId": "token.font-family",
+      "severity": "blocking",
+      "page": "arial.html",
+      "width": 390,
+      "measured": "main > p Arial",
+      "expected": "a token font stack (\"Fixture Serif\", serif)",
+      "fixClass": "token"
+    },
+    {
+      "ruleId": "font.fallback",
+      "severity": "blocking",
+      "page": "arial.html",
+      "width": 1440,
+      "measured": "main > p rendered by Liberation Sans (platform font); family \"Arial\" is not a token web font",
+      "expected": "rendered by the loaded web font of a token family (Fixture Serif)",
+      "fixClass": "font"
+    },
+    {
+      "ruleId": "token.font-family",
+      "severity": "blocking",
+      "page": "arial.html",
+      "width": 1440,
+      "measured": "main > p Arial",
+      "expected": "a token font stack (\"Fixture Serif\", serif)",
+      "fixClass": "token"
+    },
+    {
+      "ruleId": "axe.landmark-complementary-is-top-level",
+      "severity": "warning",
+      "page": "best-practice.html",
+      "width": 390,
+      "measured": 1,
+      "expected": "0 nodes",
+      "fixClass": "accessibility"
+    },
+    {
+      "ruleId": "axe.landmark-complementary-is-top-level",
+      "severity": "warning",
+      "page": "best-practice.html",
+      "width": 1440,
+      "measured": 1,
+      "expected": "0 nodes",
+      "fixClass": "accessibility"
+    },
+    {
+      "ruleId": "layout.clipped",
+      "severity": "blocking",
+      "page": "clipped.html",
+      "width": 390,
+      "measured": "main > p: text cut off by its overflow box",
+      "expected": "text fits inside every overflow: hidden or clip box",
+      "fixClass": "layout"
+    },
+    {
+      "ruleId": "layout.clipped",
+      "severity": "blocking",
+      "page": "clipped.html",
+      "width": 1440,
+      "measured": "main > p: text cut off by its overflow box",
+      "expected": "text fits inside every overflow: hidden or clip box",
+      "fixClass": "layout"
+    },
+    {
+      "ruleId": "console.error",
+      "severity": "blocking",
+      "page": "console.html",
+      "width": 390,
+      "measured": "kanon fixture: planted console error",
+      "expected": "no console errors",
+      "fixClass": "script"
+    },
+    {
+      "ruleId": "console.error",
+      "severity": "blocking",
+      "page": "console.html",
+      "width": 1440,
+      "measured": "kanon fixture: planted console error",
+      "expected": "no console errors",
+      "fixClass": "script"
+    },
+    {
+      "ruleId": "font.fallback",
+      "severity": "blocking",
+      "page": "font-missing.html",
+      "width": 390,
+      "measured": "main > h1 rendered by Liberation Serif (platform font); FontFace \"Fixture Serif\" error",
+      "expected": "rendered by the loaded web font of a token family (Fixture Serif)",
+      "fixClass": "font"
+    },
+    {
+      "ruleId": "font.fallback",
+      "severity": "blocking",
+      "page": "font-missing.html",
+      "width": 390,
+      "measured": "main > p rendered by Liberation Serif (platform font); FontFace \"Fixture Serif\" error",
+      "expected": "rendered by the loaded web font of a token family (Fixture Serif)",
+      "fixClass": "font"
+    },
+    {
+      "ruleId": "font.load-failed",
+      "severity": "blocking",
+      "page": "font-missing.html",
+      "width": 390,
+      "measured": "FontFace \"Fixture Serif\" status error",
+      "expected": "every requested token font face loads",
+      "fixClass": "font"
+    },
+    {
+      "ruleId": "font.fallback",
+      "severity": "blocking",
+      "page": "font-missing.html",
+      "width": 1440,
+      "measured": "main > h1 rendered by Liberation Serif (platform font); FontFace \"Fixture Serif\" error",
+      "expected": "rendered by the loaded web font of a token family (Fixture Serif)",
+      "fixClass": "font"
+    },
+    {
+      "ruleId": "font.fallback",
+      "severity": "blocking",
+      "page": "font-missing.html",
+      "width": 1440,
+      "measured": "main > p rendered by Liberation Serif (platform font); FontFace \"Fixture Serif\" error",
+      "expected": "rendered by the loaded web font of a token family (Fixture Serif)",
+      "fixClass": "font"
+    },
+    {
+      "ruleId": "font.load-failed",
+      "severity": "blocking",
+      "page": "font-missing.html",
+      "width": 1440,
+      "measured": "FontFace \"Fixture Serif\" status error",
+      "expected": "every requested token font face loads",
+      "fixClass": "font"
+    },
+    {
+      "ruleId": "axe.image-alt",
+      "severity": "blocking",
+      "page": "image-alt.html",
+      "width": 390,
+      "measured": 1,
+      "expected": "0 nodes",
+      "fixClass": "accessibility"
+    },
+    {
+      "ruleId": "axe.image-alt",
+      "severity": "blocking",
+      "page": "image-alt.html",
+      "width": 1440,
+      "measured": 1,
+      "expected": "0 nodes",
+      "fixClass": "accessibility"
+    },
+    {
+      "ruleId": "headline.lines",
+      "severity": "warning",
+      "page": "long-headline.html",
+      "width": 390,
+      "measured": "main > h1 3 lines",
+      "expected": "at most 2 lines",
+      "fixClass": "typography"
+    },
+    {
+      "ruleId": "network.failed",
+      "severity": "blocking",
+      "page": "missing-image.html",
+      "width": 390,
+      "measured": "GET /assets/missing.png 404",
+      "expected": "every request succeeds with HTTP status below 400",
+      "fixClass": "resource"
+    },
+    {
+      "ruleId": "network.failed",
+      "severity": "blocking",
+      "page": "missing-image.html",
+      "width": 1440,
+      "measured": "GET /assets/missing.png 404",
+      "expected": "every request succeeds with HTTP status below 400",
+      "fixClass": "resource"
+    },
+    {
+      "ruleId": "token.colour",
+      "severity": "blocking",
+      "page": "off-token-colour.html",
+      "width": 390,
+      "measured": "main > p color rgb(59, 42, 92)",
+      "expected": "text and background colours from the token set",
+      "fixClass": "token"
+    },
+    {
+      "ruleId": "token.colour",
+      "severity": "blocking",
+      "page": "off-token-colour.html",
+      "width": 1440,
+      "measured": "main > p color rgb(59, 42, 92)",
+      "expected": "text and background colours from the token set",
+      "fixClass": "token"
+    },
+    {
+      "ruleId": "token.font-size",
+      "severity": "blocking",
+      "page": "off-token-size.html",
+      "width": 390,
+      "measured": "main > p:nth-of-type(2) 15px",
+      "expected": "a token size at this width (18px, 27px, 31.5px)",
+      "fixClass": "token"
+    },
+    {
+      "ruleId": "token.font-size",
+      "severity": "blocking",
+      "page": "off-token-size.html",
+      "width": 1440,
+      "measured": "main > p:nth-of-type(2) 15px",
+      "expected": "a token size at this width (18px, 27px, 45px)",
+      "fixClass": "token"
+    },
+    {
+      "ruleId": "layout.overflow",
+      "severity": "blocking",
+      "page": "overflow.html",
+      "width": 390,
+      "measured": "document scrollWidth 567px > clientWidth 390px; offenders: main > div (right edge 567px)",
+      "expected": "no horizontal document overflow (WCAG 1.4.10)",
+      "fixClass": "layout"
+    },
+    {
+      "ruleId": "target.min",
+      "severity": "blocking",
+      "page": "small-button.html",
+      "width": 390,
+      "measured": "main > div > button 16px x 16px",
+      "expected": "at least 44px x 44px",
+      "fixClass": "layout"
+    },
+    {
+      "ruleId": "target.min",
+      "severity": "blocking",
+      "page": "small-button.html",
+      "width": 1440,
+      "measured": "main > div > button 16px x 16px",
+      "expected": "at least 44px x 44px",
+      "fixClass": "layout"
+    },
+    {
+      "ruleId": "axe.target-size",
+      "severity": "blocking",
+      "page": "target-size.html",
+      "width": 390,
+      "measured": 2,
+      "expected": "0 nodes",
+      "fixClass": "accessibility"
+    },
+    {
+      "ruleId": "target.min",
+      "severity": "blocking",
+      "page": "target-size.html",
+      "width": 390,
+      "measured": "main > div > button:nth-of-type(1) 16px x 16px",
+      "expected": "at least 44px x 44px",
+      "fixClass": "layout"
+    },
+    {
+      "ruleId": "target.min",
+      "severity": "blocking",
+      "page": "target-size.html",
+      "width": 390,
+      "measured": "main > div > button:nth-of-type(2) 16px x 16px",
+      "expected": "at least 44px x 44px",
+      "fixClass": "layout"
+    },
+    {
+      "ruleId": "axe.target-size",
+      "severity": "blocking",
+      "page": "target-size.html",
+      "width": 1440,
+      "measured": 2,
+      "expected": "0 nodes",
+      "fixClass": "accessibility"
+    },
+    {
+      "ruleId": "target.min",
+      "severity": "blocking",
+      "page": "target-size.html",
+      "width": 1440,
+      "measured": "main > div > button:nth-of-type(1) 16px x 16px",
+      "expected": "at least 44px x 44px",
+      "fixClass": "layout"
+    },
+    {
+      "ruleId": "target.min",
+      "severity": "blocking",
+      "page": "target-size.html",
+      "width": 1440,
+      "measured": "main > div > button:nth-of-type(2) 16px x 16px",
+      "expected": "at least 44px x 44px",
+      "fixClass": "layout"
+    }
+  ],
+  "allowed": [],
+  "pages": [
+    "arial.html",
+    "best-practice.html",
+    "clean.html",
+    "clipped.html",
+    "console.html",
+    "font-missing.html",
+    "image-alt.html",
+    "long-headline.html",
+    "missing-image.html",
+    "off-token-colour.html",
+    "off-token-size.html",
+    "overflow.html",
+    "scroll-table.html",
+    "small-button.html",
+    "sr-only.html",
+    "target-size.html"
+  ],
+  "widths": [
+    390,
+    1440
+  ],
+  "colorScheme": "light",
+  "axeOptions": {
+    "runOnly": {
+      "type": "tag",
+      "values": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa",
+        "best-practice"
+      ]
+    },
+    "rules": {
+      "aria-roledescription": {
+        "enabled": true
+      },
+      "audio-caption": {
+        "enabled": true
+      },
+      "landmark-complementary-is-top-level": {
+        "enabled": true
+      },
+      "target-size": {
+        "enabled": true
+      }
+    }
+  },
+  "targetMin": 44,
+  "headlineMaxLines": 2,
+  "incomplete": [
+    {
+      "ruleId": "axe.color-contrast",
+      "page": "overflow.html",
+      "width": 390,
+      "nodes": 1
+    },
+    {
+      "ruleId": "axe.color-contrast",
+      "page": "scroll-table.html",
+      "width": 390,
+      "nodes": 7
+    }
+  ]
+}

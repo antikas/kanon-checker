@@ -1,0 +1,22 @@
+:root {
+  --colour-ink: #1a1a1a;
+  --colour-ink-muted: #4a4a4a;
+  --colour-paper: #fdfcf8;
+  --colour-paper-raised: #ffffff;
+  --colour-line: #d9d6cc;
+  --colour-accent: #1f5fbf;
+  --colour-accent-strong: #163f80;
+  --colour-accent-soft: #dce8fa;
+  --colour-success: #1e7a3c;
+  --colour-success-soft: #d8f0df;
+  --colour-warning: #8a5a00;
+  --colour-warning-soft: #fbecc8;
+  --colour-danger: #b42318;
+  --colour-danger-soft: #fbdcd9;
+  --colour-focus: #0b57d0;
+  --colour-link: #1546a0;
+  --colour-link-visited: #5b2a86;
+  --colour-shadow: #00000033;
+  --colour-overlay: #1a1a1acc;
+  --colour-highlight: #fff3b0;
+}

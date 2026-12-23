@@ -1,0 +1,20 @@
+/* Brand colours moved to tokens.css; #fff and rgb(255, 255, 255) are gone. */
+body {
+  margin: 0;
+  background: var(--colour-paper);
+  color: var(--colour-ink) /* was #fff */;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: var(--size-2);
+}
+
+a:hover {
+  color: var(--colour-link);
+}
+
+code {
+  font-family: monospace;
+}
+
+blockquote::before {
+  content: "font-family: Georgia; #fff";
+}

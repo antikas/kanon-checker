@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wide table in a scroll region</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.scroller {
+  overflow-x: auto;
+}
+
+table {
+  width: 60rem;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Wide table</h1>
+<div class="scroller" role="region" aria-label="Measurements" tabindex="0">
+<table>
+<caption>Measurements</caption>
+<thead><tr><th scope="col">Page</th><th scope="col">Narrow width</th><th scope="col">Wide width</th><th scope="col">Notes</th></tr></thead>
+<tbody>
+<tr><td>Home</td><td>No findings at the narrow width</td><td>No findings at the wide width</td><td>The table scrolls inside its own region</td></tr>
+<tr><td>About</td><td>No findings at the narrow width</td><td>No findings at the wide width</td><td>The document itself never scrolls sideways</td></tr>
+</tbody>
+</table>
+</div>
+</main>
+</body>
+</html>

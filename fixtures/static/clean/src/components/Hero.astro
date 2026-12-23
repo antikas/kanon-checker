@@ -1,0 +1,25 @@
+---
+// The previous palette used #fff here; tokens replaced it.
+const { heading } = Astro.props;
+const tagline = "A sans-serif headline, set in #fff on #000";
+---
+<!-- legacy: style="color: #fff" -->
+<section class="hero">
+  <h1>{heading}</h1>
+  <p>{tagline}</p>
+  <p>Our sans-serif face reads well at small sizes. Don't use 12px type or rgb(0, 0, 0) text.</p>
+</section>
+
+<style>
+  /* Old value: #fff on #000, font-size: 18px, font-family: Arial */
+  .hero {
+    background: var(--colour-paper) /* was rgb(255, 255, 255) */;
+    color: var(--colour-ink); /* was #fff */
+    font-family: var(--font-body), system-ui, sans-serif;
+    font-size: var(--size-3);
+  }
+  .hero::after {
+    content: "#fff";
+    background-image: url(#gradient-1);
+  }
+</style>
